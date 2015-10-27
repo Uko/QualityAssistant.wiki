@@ -8,6 +8,7 @@ UX changes
 ----------
 Now you will see more than one critic of the same rule, if there are multiple violations.
 
+![](critics.png)
 
 Critic Objects
 --------------
