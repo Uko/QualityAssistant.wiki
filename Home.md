@@ -3,6 +3,8 @@ V2 Release candidates
 
 Version 2 of QualityAssistant brings some core changes of critics handling. These changes come from [Renraku](https://github.com/Uko/Renraku) model. At the moment you can install the latest release candidate from the configuration browser of Pharo5.
 
+:tada: **QualityAssistant** needs early users and feedback to become better:exclamation:
+
 :computer: UX changes
 ---------------------
 
