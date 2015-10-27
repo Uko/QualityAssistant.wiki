@@ -3,8 +3,8 @@ V2 Release candidates
 
 Version 2 of QualityAssistant brings some core changes of critics handling. These changes come from [Renraku](https://github.com/Uko/Renraku) model. At the moment you can install the latest release candidate from the configuration browser of Pharo5.
 
-UX changes
-----------
+:computer: UX changes
+---------------------
 
 ###Multiple critics
 
@@ -24,8 +24,8 @@ Autofix got more sophisticated, it can provide more solutions than just ones ava
 
 Now the plugins in Inspector and Spotter can be toggled in **settings** (QualityAssistant group) and are **disabled** by default.
 
-Implementation Features
------------------------
+:wrench: Implementation Features
+--------------------------------
 
 ###Critic Objects
 
