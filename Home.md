@@ -1,1 +1,1 @@
-[V2.0 Release candidates](V2.0-Release-candidates)
+[V2.0 Update](V2.0-Update)
